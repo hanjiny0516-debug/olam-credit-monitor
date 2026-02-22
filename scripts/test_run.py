@@ -1,0 +1,1 @@
+print("Olam credit monitor running successfully")
